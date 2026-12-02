@@ -13,3 +13,9 @@ Video: https://youtu.be/XLHZVTX6k_E
 ## Physarum polycephalum
 
 ![Physarum](.github/physarum.jpg)
+
+## 中文阅读说明
+
+这个 Unity 项目用 GPU 计算着色器模拟黏菌（*Physarum polycephalum*）。工程记录的编辑器版本为 Unity 2020.3.2f1。打开工程后，可以从示例场景查看模拟效果。
+
+[示例场景](Assets/Scenes/Main.unity) · [编辑器版本记录](ProjectSettings/ProjectVersion.txt)
